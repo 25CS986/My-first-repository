@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculator</title>
+<style>
+body{font-family:Arial;text-align:center;margin-top:50px}
+input{width:220px;padding:10px;font-size:18px;text-align:right}
+button{width:50px;height:50px;font-size:18px;margin:3px}
+</style>
+</head>
+<body>
+<h2>Calculator</h2>
+<input id="display" readonly>
+<br><br>
+<button onclick="add('7')">7</button>
+<button onclick="add('8')">8</button>
+<button onclick="add('9')">9</button>
+<button onclick="add('/')">/</button><br>
+<button onclick="add('4')">4</button>
+<button onclick="add('5')">5</button>
+<button onclick="add('6')">6</button>
+<button onclick="add('*')">*</button><br>
+<button onclick="add('1')">1</button>
+<button onclick="add('2')">2</button>
+<button onclick="add('3')">3</button>
+<button onclick="add('-')">-</button><br>
+<button onclick="add('0')">0</button>
+<button onclick="add('.')">.</button>
+<button onclick="calc()">=</button>
+<button onclick="add('+')">+</button><br><br>
+<button onclick="clearAll()" style="width:220px">Clear</button>
+<script>
+function add(v){document.getElementById('display').value+=v}
+function calc(){document.getElementById('display').value=eval(document.getElementById('display').value)}
+function clearAll(){document.getElementById('display').value=''}
+</script>
+</body>
+</html>
